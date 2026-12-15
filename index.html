@@ -18,14 +18,9 @@
   <p class="hint" id="hint">move your mouse &middot; click the cat &middot; <kbd>R</kbd> replay</p>
 
   <script src="script.js"></script>
-    <script>
-      window.va =
-        window.va ||
-        function () {
-          (window.vaq = window.vaq || []).push(arguments);
-        };
-    </script>
-    <script defer src="/_vercel/insights/script.js">
-    </script>
+  <script type="module">
+    import { inject } from './node_modules/@vercel/analytics/dist/index.mjs';
+    inject();
+  </script>
 </body>
 </html>
