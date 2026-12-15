@@ -1,0 +1,16 @@
+{
+  "name": "ch-26",
+  "version": "1.0.0",
+  "description": "ASCII Christmas Cat with Vercel Web Analytics",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build step required for vanilla HTML/JS project'"
+  },
+  "keywords": ["ascii", "christmas", "animation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
