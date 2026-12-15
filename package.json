@@ -1,0 +1,20 @@
+{
+  "name": "ch-26",
+  "version": "1.0.0",
+  "description": "ASCII Christmas Cat with Vercel Analytics",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}

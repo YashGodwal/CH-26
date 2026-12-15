@@ -1,3 +1,8 @@
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Analytics
+inject();
+
 const stage = document.getElementById("stage");
 const glCanvas = document.getElementById("ascii");
 const fxCanvas = document.getElementById("glow");
